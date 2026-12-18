@@ -144,6 +144,9 @@ See more info in [Credly](https://www.credly.com/users/antti-juhana-maki).
 - *Oct 2022* Scrum -- Professional Scrum Master I (PSM I)
 
 # 🏆 Awards
+## 🏅 Vuoden Siili Nääs 2026 — Siili
+Siili of the Year at the Tampere office, **chosen by colleagues**.
+
 ## 🏅 The Clippy Award 2024 — Solita
 Awarded to a colleague always ready to help and **always sharing his knowledge** — for example through mentoring and by driving several internal study groups that raised the team's know-how of modern technologies.
 
@@ -210,6 +213,7 @@ Awarded to a colleague always ready to help and **always sharing his knowledge**
 - Optimizing **data pipelines** to enhance performance and reliability.
 - Ensuring seamless **data integration** across multiple sources for analytics and operations.
 - Working with **time-series** data
+- Implemented **data quality** validation rules (e.g. NOT NULL checks, deduplication) and **CI/CD pipelines** in Azure DevOps; worked with **Unity Catalog** and **data lineage**.
 
 ### 🛠️ Tech Stack
 - Databricks, PostgreSQL, Azure, Azure Data Factory, Azure DevOps

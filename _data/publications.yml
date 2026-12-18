@@ -1,3 +1,14 @@
+- article_id: maki2026four
+  authors:
+  - Mäki, Antti-Juhana
+  category:
+  - regular
+  doi: 10.5281/zenodo.24459573
+  highlighted_author: Mäki, Antti-Juhana
+  journal: Zenodo
+  title: 'Four Methodological Gaps in Field Potential Analysis of hiPSC-Cardiomyocytes:
+    A Narrative Review of Multielectrode Array Studies Since 2022'
+  year: '2026'
 - article_id: yrjanainen2024barrier
   authors:
   - Yrjänäinen, Alma
@@ -38,7 +49,6 @@
   authors:
   - Mäki, Antti-Juhana
   category:
-  - regular
   - DatAnalyzer
   doi: 10.5281/zenodo.10205591
   highlighted_author: Mäki, Antti-Juhana
